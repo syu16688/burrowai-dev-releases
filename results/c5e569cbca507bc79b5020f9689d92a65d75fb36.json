@@ -1,0 +1,9 @@
+{
+  "commit": "c5e569cbca507bc79b5020f9689d92a65d75fb36",
+  "context": "burrow-mirror/publish",
+  "description": "publish/v0.1.215: done",
+  "drop": "syu16688/burrowai-dev-releases-drop",
+  "state": "success",
+  "tag": "publish/v0.1.215",
+  "target_url": "https://github.com/syu16688/burrowai-dev-releases/actions/runs/48927678876"
+}
